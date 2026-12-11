@@ -10,7 +10,7 @@ Full-stack and AI integration engineer in St. Louis. I build web apps with React
 <a href="https://devpost.com/software/ground-control-qdsam7"><img src="assets/groundcontrol.gif" alt="Ground Control demo" width="100%"></a>
 <h4>Ground Control 🏆</h4>
 1st place, HackWashU 2026 Fall AI Build Challenge. Checks whether a repo's README still matches its code and maps the results for public repos as a live sky.<br>
-<sub>TypeScript · Bun · Gemini · GitHub Actions · Docker</sub><br>
+<sub>TypeScript · Bun · Gemini · Claude · GitHub Actions · Docker</sub><br>
 <a href="https://devpost.com/software/ground-control-qdsam7">Devpost</a> · <a href="https://github.com/rcwoshimao/hackwashu-2026">Code</a>
 </td>
 <td width="50%" valign="top">
